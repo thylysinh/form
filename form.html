@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Short Course Form</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f3f4;
+    margin: 0;
+}
+.header {
+    background: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    position: sticky;
+    top:0;
+    border-bottom: 1px solid #ddd;
+}
+.tabs {
+    display: flex;
+    justify-content: space-around;
+    background: #fff;
+    padding: 10px;
+    border-radius: 20px;
+    margin: 10px;
+    border: 2px solid #ffffff;
+}
+
+.tab {
+    padding: 8px 15px;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.tab.active {
+    background: #e8eaed;
+}
+.card {
+    background: white;
+    margin: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.question {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+.option {
+    display: flex;
+    align-items: center;
+    margin: 8px 0;
+}
+
+.option input {
+    margin-right: 10px;
+}
+.input-line {
+    border: none;
+    border-bottom: 1px solid #aaa;
+    width: 100%;
+    padding: 5px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="header">Short course</div>
+
+<div class="tabs">
+    <div class="tab">Questions</div>
+    <div class="tab active">Preview</div>
+    <div class="tab">Responses</div>
+    <div class="tab">Settings</div>
+</div>
+
+<div class="card">
+    <div class="question">
+        សូមជ្រើសរើសភេទរបស់អ្នក... <span style="color:red">*</span>
+    </div>
+
+    <label class="option">
+        <input type="radio" name="gender"> ស្រី
+    </label>
+
+    <label class="option">
+        <input type="radio" name="gender"> ប្រុស
+    </label>
+
+    <label class="option">
+        <input type="radio" name="gender"> គួរសម
+    </label>
+</div>
+
+<div class="card">
+    <div class="question">
+        តើអ្នកមានបទពិសោធន៍ប៉ុន្មានឆ្នាំ...? <span style="color:red">*</span>
+    </div>
+
+    <label class="option">
+        <input type="radio" name="exp"> 1 ឆ្នាំ
+    </label>
+
+    <label class="option">
+        <input type="radio" name="exp"> 3 ឆ្នាំ
+    </label>
+
+    <label class="option">
+        <input type="radio" name="exp"> 5 ឆ្នាំ
+    </label>
+
+    <label class="option">
+        <input type="radio" name="exp"> ផ្សេងៗ
+    </label>
+
+    <input class="input-line" type="text" placeholder="សរសេរចម្លើយ...">
+</div>
+
+<div class="card">
+    <div class="question">
+        សូមជ្រើសម៉ោងសិក្សា (ម៉ោង 2 ម៉ោង)
+    </div>
+
+    <label class="option">
+        <input type="radio" name="time"> 9:30 - 10:30 ព្រឹក
+    </label>
+
+    <label class="option">
+        <input type="radio" name="time"> 10:40 - 11:40 ព្រឹក
+    </label>
+
+    <label class="option">
+        <input type="radio" name="time"> ផ្សេងៗ
+    </label>
+
+    <input class="input-line" type="text" placeholder="សរសេរចម្លើយ...">
+</div>
+
+</body>
+</html>
